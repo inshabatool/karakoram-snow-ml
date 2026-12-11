@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Karakoram snow cover: explainable machine learning of climatic drivers"
+type: software
+authors:
+  - family-names: Batool
+    given-names: Insha
+    orcid: "https://orcid.org/0009-0005-5549-9990"
+    affiliation: "CEREGE, CNRS, Aix-Marseille University, France"
+repository-code: "https://github.com/inshabatool/karakoram-snow-ml"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-11
+abstract: >-
+  Code and derived monthly data for an explainable machine-learning analysis
+  (Random Forest, XGBoost, SHAP, Mann-Kendall) of the climatic drivers of
+  MODIS snow cover in the Karakoram and the Hunza, Shigar and Shyok basins, 2000-2025.
+keywords:
+  - Karakoram anomaly
+  - snow cover
+  - explainable machine learning
+  - SHAP
+  - Western Disturbances
