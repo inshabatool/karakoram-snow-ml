@@ -2,8 +2,8 @@
 
 Code and derived data for **"Unraveling the Climatic Drivers of the Karakoram Anomaly Through Explainable Machine Learning"** (Insha Batool; AGU Fall Meeting 2026, session C43C, abstract 2075483).
 
-- Preprint (ESS Open Archive, not peer-reviewed): _add DOI here after posting_
-- Code archive (Zenodo): _add DOI here after the v1.0 release_
+- Preprint (ESS Open Archive, not peer-reviewed): _DOI
+- Code archive (Zenodo): _DOI
 
 ## What this does
 
